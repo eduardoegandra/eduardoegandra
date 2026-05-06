@@ -1,22 +1,32 @@
-# Olá, eu sou o Eduardo Gandra 👋
+## ✌🏻Olá, meu nome é Eduardo Gandra e...
 
-Sou estudante de **Sistemas de Informação** na Universidade Federal de Ouro Preto (UFOP).
+- 🎓 Sou estudante do curso de **sistemas de informação**, na [**Universidade Federal de Ouro Preto - MG**](https://ufop.br/)
 
-## Stack Tecnológica
+- 🧑🏻‍💻 Meu foco é desenvolvimento front-end e análise de dados, atuando com tecnologias como JavaScript, React, Python e ferramentas do ecossistema de dados. Busco integrar a criação de interfaces modernas com a interpretação e visualização de dados, gerando soluções mais completas e orientadas à informação.
+<br>
 
-### 🛠️ Ferramentas & Frameworks
-- ![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat&logo=github&logoColor=white)
-- ![Docker](https://img.shields.io/badge/-Docker-2496ed?style=flat&logo=docker&logoColor=white)
+##
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,html,css,c,nodejs,react,java,spring,python" />
+</p>
 
-### 💻 Linguagens de Programação
-- ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-- ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=black)
-- ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+<div align="center">
+  <img src="https://github-readme-stats-three-eta-8e3iyzhdf8.vercel.app/api?username=eduardoegandra&theme=transparent&hide_border=true&include_all_commits=true&count_private=false&hide=issues"
+    valign="top" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github-readme-stats-three-eta-8e3iyzhdf8.vercel.app/api/top-langs/?username=eduardoegandra&layout=compact&langs_count=6&hide=html,css&theme=transparent&hide_border=true"/>
+</div>
 
-### 🌐 Desenvolvimento Web
-- ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)
-- ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)
+## 📬 Contato
 
-## 📬 Entre em Contato
-- GitHub: [@eduardoegandra](https://github.com/eduardoegandra)
-- LinkedIn: [Eduardo Gandra](https://www.linkedin.com/in/eduardogandra/)
+<p align="center">
+  <a href="mailto:eduardo.gandra12@icloud.com" target="_blank">
+    <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/eduardogandra/" target="_blank">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/dudugandra/" target="_blank">
+    <img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
