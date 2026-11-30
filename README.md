@@ -1,7 +1,7 @@
 ## Olá, eu sou o Eduardo 👋
 
-Estudante de **Sistemas de Informação** na [UFOP](https://ufop.br/), com foco em **desenvolvimento front-end** e **análise de dados**.
-Gosto de unir interfaces bem feitas com a visualização de dados, e hoje também estudo **agentes de IA** e automação.
+Estudante de **Sistemas de Informação** na [UFOP](https://ufop.br/), com foco em **desenvolvimento full stack com IA** e **análise de dados**.
+Gosto de criar aplicações completas, do back-end à interface, usando IA para automatizar processos e transformar dados em decisões.
 
 <br>
 
